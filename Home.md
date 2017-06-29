@@ -5,6 +5,7 @@
 ## Recent Notes
 
 ### 2017
+* [June 29](https://github.com/callstack-io/react-native-paper/wiki/June-29,-2017)
 * [June 23](https://github.com/callstack-io/react-native-paper/wiki/June-23,-2017)
 * [May 30](https://github.com/callstack-io/react-native-paper/wiki/May-30,-2017)
 * [May 10](https://github.com/callstack-io/react-native-paper/wiki/May-10,-2017)
