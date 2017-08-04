@@ -4,7 +4,7 @@
 * [ferrannp](https://github.com/ferrannp)
 * [ahmedlhanafy](https://github.com/ahmedlhanafy)
 * [adamtrz](https://github.com/adamTrz)
-* [thymikee] (https://github.com/thymikee/)
+* [thymikee](https://github.com/thymikee)
 
 ## Done
 
