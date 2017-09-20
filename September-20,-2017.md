@@ -10,7 +10,7 @@
 * (satya164) Will take over TextInput PR
 
 ## Plan
-* (satya164) Create a website
+* (satya164) Create a website -> Make the design
 * (ferrannp) Adapt Toolbar to iOS platform adaptation
 * (Krizzu) withTheme throws warning about refs and stateless components bug high priority
 * (lukewalczak) Checkbox as part of a list item / row / etc #134
