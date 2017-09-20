@@ -1,0 +1,19 @@
+## Attendees
+
+* [satya164](https://github.com/satya164)
+* [ferrannp](https://github.com/ferrannp)
+* [lukewalczak](https://github.com/lukewalczak)
+
+## Pending PRs
+* (ahmedlhanafy) Fix Dark Theme PR.
+* (ahmedlhanafy) Need to rebase and run `yarn run lint -- --fix` for Dialog PR
+* (satya164) Will take over TextInput PR
+
+## Plan
+* (ferrannp) Adapt Toolbar to iOS platform adaptation
+* (satya164) Improve documentation
+* (Krizzu) withTheme throws warning about refs and stateless components bug high priority
+* (lukewalczak) Checkbox as part of a list item / row / etc #134
+* (lukewalczak) Adapt checkboxes and radio buttons to iOS platform adaptation
+* (Krizzu) Mention what version of RN is supported
+* (Krizzu) Remove elevation as prop for Paper and use it from style + setNativeProps
