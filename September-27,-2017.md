@@ -24,6 +24,7 @@
 ## Plan
 * (satya164) Create a website -> Make the design
 * (lukewalczak) Adapt checkboxes, switches and radio buttons to iOS platform adaptation
+* (lukewalczak) CHange example to use our own Toolbar
 * (jukben) Continue trying more with GridView to use VirtualizedList and support orientation changes
 * (Krizzu) Bottom Tabs
 
