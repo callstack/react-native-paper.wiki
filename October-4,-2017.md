@@ -2,7 +2,7 @@
 
 * [satya164](https://github.com/satya164)
 * [ferrannp](https://github.com/ferrannp)
-* [ahmedlhanafy] (https://github.com/ahmedlhanafy)
+* [ahmedlhanafy](https://github.com/ahmedlhanafy)
 * [lukewalczak](https://github.com/lukewalczak)
 * [jukben](https://github.com/jukben)
 * [krizzu](https://github.com/krizzu)
