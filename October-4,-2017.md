@@ -7,12 +7,12 @@
 * [jukben](https://github.com/jukben)
 * [krizzu](https://github.com/krizzu)
 
-# Done
+## Done
 * (ferrannp) Adapt Toolbar to iOS platform adaptation
 * (Krizzu) Remove elevation as prop for Paper and use it from style + setNativeProps
 * (lukewalczak) Adapt checkboxes, switches and radio buttons to iOS platform adaptation
 
-# Needs review
+## Needs review
 * (ferrannp) TextInput PR
 * (satya164) Review Dialog PR again
 
