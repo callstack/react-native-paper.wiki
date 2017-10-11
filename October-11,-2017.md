@@ -8,7 +8,7 @@
 * [krizzu](https://github.com/krizzu)
 
 ## Done
-* (ahmedlhanafy) - Dialog component
+* (ahmedlhanafy) Dialog component
 * (lukewalczak) Change example to use our own Toolbar
 
 ## Needs review
