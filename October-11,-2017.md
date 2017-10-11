@@ -20,7 +20,7 @@
 ## Plan
 * (satya164) Fix TouchableRipple throwing because of `setNativeProps`
 * (satya164) Design/mockup for the web
-* (*FREE*) Flow is broken in example folder 
+* (**FREE**) Flow is broken in example folder 
 
 ## Ongoing work
 * (EVERYBODY NOW) Improve documentation generation
