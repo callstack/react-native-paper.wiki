@@ -13,4 +13,4 @@
 
 ## Plan
 * Finish all docs issues which is the only thing left for 0.1.0
-* DESING OF THE WEB
+* DESIGN OF THE WEB
