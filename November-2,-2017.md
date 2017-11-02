@@ -12,4 +12,5 @@
 
 ## Plan
 * Make some tweaks to Dark theme (@lukewalczak)
+* Fixing Flow (@satya164)
 * Lot of docs issues to release beta (all)
