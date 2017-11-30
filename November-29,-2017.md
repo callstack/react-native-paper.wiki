@@ -17,4 +17,4 @@
 * Screenshots on docs (@?)
 
 ## Blockers
-* We need an update on `component-docs` for writing front page
+* `component-docs` was updated, we need release of Linaria to start working on front page using React components (although we do not have a design)
