@@ -12,7 +12,7 @@
 * FAB options https://github.com/callstack/react-native-paper/issues/210 (@lukewalczak)
 
 ## Plan
-* Toolbar button on iOS is misaligned (@ferranp)
+* Toolbar button on iOS is misaligned (@ferrannp) <-- probably due updating
 * Working on docs: title and a bit of design (@?)
 * Screenshots on docs which needs to make the component-docs generator compatible. For now we can hardcode the screenshot using markdown (@?)
 * Snackbar: https://github.com/callstack/react-native-paper/issues/16 (@?). We first create the component, then will care about layers and others.
