@@ -33,4 +33,4 @@
 ## Future
 
 * Portal https://github.com/callstack/react-native-paper/issues/43
-* Menu and Dropdown (@ksropa)
+* Menu and Dropdown (@kpsroka)
