@@ -5,6 +5,7 @@
 ## Recent Notes
 
 ### 2018 - The year of Paper
+* [February 14](https://github.com/callstack/react-native-paper/wiki/February-14,-2018)
 * [January 31](https://github.com/callstack/react-native-paper/wiki/January-31,-2018)
 
 ### 2017
