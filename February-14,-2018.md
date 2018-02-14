@@ -23,10 +23,12 @@
 
 * Toolbar button on iOS is misaligned (@ferrannp)
 * Add Helper text and Error text to TextInput (@sroka)
-* TextArea (@sroka)
-* More screenshots on docs 
+* More screenshots on docs (@all)
 * Write blog post (@ferrannp)
+* Announce release (@ferrannp)
 
-## Future
+## Post-release
 
-* 
+* TextArea (@sroka)
+* Layering/Portal https://github.com/callstack/react-native-paper/issues/43
+* Menu and Dropdown (@kpsroka)
