@@ -1,0 +1,141 @@
+### `SearchBar` was removed in favour of `Searchbar` ([8c5bc51](https://github.com/callstack/react-native-paper/commit/8c5bc5165bbbb2c6ef2c3295db731f9e491d6a5f))
+
+Udate your imports to use `Searchbar` instead of `SearchBar`.
+
+Change this:
+
+```js
+import { SearchBar } from 'react-native-paper';
+```
+
+To this:
+
+```js
+import { Searchbar } from 'react-native-paper';
+```
+
+### React elements are no longer supported in the `icon` prop ([65ad2a0](https://github.com/callstack/react-native-paper/commit/8c5bc5165bbbb2c6ef2c3295db731f9e491d6a5f))
+
+If you are passing a React element to the `icon` prop, change it to a function returning an element instead.
+
+Change this:
+
+```js
+<Button
+  icon={(
+    <Image
+      source={require('../assets/chameleon.jpg')}
+      style={{ width: 16, height: 16 }}
+    />
+  )}
+>
+  Press me
+</Button>
+```
+
+To this:
+
+```js
+<Button
+  icon={({ size, color }) => (
+    <Image
+      source={require('../assets/chameleon.jpg')}
+      style={{ width: size, height: size, tintColor: color }}
+    />
+  )}
+>
+  Press me
+</Button>
+```
+
+### `Paper` was renamed to `Surface` ([3485402](https://github.com/callstack/react-native-paper/commit/3485402a1f7e9f2954f3bcb02373e0007939407f))
+
+Change this:
+
+```js
+import { Paper } from 'react-native-paper';
+```
+
+To this:
+
+```js
+import { Surface } from 'react-native-paper';
+```
+
+### `Button` was redesigned with API changes ([37091c7](https://github.com/callstack/react-native-paper/commit/37091c7616ffa738b700d443f777b50bb9721be4))
+
+The `raised` prop has been removed in favour of a `mode` prop.
+
+If you have `raised={true}` and `primary={true}`, update it to `mode="contained"`.
+
+Change this:
+
+```js
+<Button raised primary>Click me</Button>
+```
+
+To this:
+
+```js
+<Button mode="contained">Click me</Button>
+```
+
+If you have `raised={true}` and `primary={false}` (default), update it to `mode="outlined"`.
+
+Change this:
+
+```js
+<Button raised>Click me</Button>
+```
+
+To this:
+
+```js
+<Button mode="outlined">Click me</Button>
+```
+
+The `primary` prop has been removed. The text color and the background color is always primary color in `mode="text"` and `mode="outlined"` respectively. To change this behaviour, use the `color` prop to customize the color.
+
+### Default margins from various components has been removed ([9ad9532](https://github.com/callstack/react-native-paper/commit/9ad9532051e6277588f6c782ff33da45f1434682))
+
+TODO
+
+### The `dark` prop was dropped in favor of `color` prop in various components ([c3bf6b0](https://github.com/callstack/react-native-paper/commit/c3bf6b09aebb32ae4780920a13edf40da7c3c7ab))
+
+TODO
+
+### The `color` prop was removed from `DrawerItem` ([734cd98](https://github.com/callstack/react-native-paper/commit/734cd9892a8e65512dc296cf78219677be940502))
+
+Instead of the `color` prop, you can now customize theme's `primary` and `text` colors to customize drawer item's appearance.
+
+### The duration statics in `Snackbar` were changed ([bc5d967](https://github.com/callstack/react-native-paper/commit/bc5d967772dff02e40d5414692cf389bf9624cd9))
+
+`Snackbar.DURATION_SHORT` (2500ms), `Snackbar.DURATION_LONG` (3500ms) and `Snackbar.DURATION_INDEFINITE` were removed in favor of `Snackbar.DURATION_SHORT` (4000ms), `Snackbar.DURATION_MEDIUM` (7000ms) and `Snackbar.DURATION_LONG` (10000ms). Either migrate to the new values in your code or pass milliseconds directly to keep old behaviour
+
+Change this:
+
+```js
+<Snackbar visible={this.state.visible} duration={Snackbar.DURATION_SHORT}>Hey there</Snackbar>
+```
+
+To this:
+
+```js
+<Snackbar visible={this.state.visible} duration={2500}>Hey there</Snackbar>
+```
+
+### `Toolbar` was split into `Appbar` and `Appbar.Header` ([d9a3d77](https://github.com/callstack/react-native-paper/commit/d9a3d77d3407b3ec399116b8523d416a8c79d5bc))
+
+TODO
+
+### `Chip` was redesigned with API changes ([1d3276a](https://github.com/callstack/react-native-paper/commit/1d3276a2abc219f542677a1c8f9437b64ea5e8a9))
+
+TODO
+
+### Components are no longer wrapped in `Portal` by default ([1c8cf5c](https://github.com/callstack/react-native-paper/commit/1c8cf5c7328f67dde7b9dd8f9b12b3f6cf500aa8))
+
+TODO
+
+### The `checked` prop was removed in favor of a `status` prop in `Checkbox` and `RadioButton` ([3b09171](https://github.com/callstack/react-native-paper/commit/3b09171aff76baddcb86f0c46685a913a4b7946d))
+
+TODO
