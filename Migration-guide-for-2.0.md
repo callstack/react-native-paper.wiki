@@ -1,3 +1,24 @@
+### Various components were renamed and/or grouped under a namespace
+
+- `Toolbar` → `Appbar.Header`
+- `ToolbarBackAction` → `Appbar.BackAction`
+- `ToolbarContent` → `Appbar.Content`
+- `CardActions` → `Card.Actions`
+- `CardContent` → `Card.Content`
+- `CardCover` → `Card.Cover`
+- `DialogActions` → `Dialog.Actions`
+- `DialogContent` → `Dialog.Content`
+- `DialogScrollArea` → `Dialog.ScrollArea`
+- `DialogTitle` → `Dialog.Title`
+- `DrawerItem` → `Drawer.Item`
+- `DrawerSection` → `Drawer.Section`
+- `FABGroup` → `FAB.Group`
+- `ListAccordion` → `List.Accordion`
+- `ListItem` → `List.Item`
+- `ListSection` → `List.Section`
+- `RadioButtonGroup` → `RadioButton.Group`
+- `Paper` → `Surface`
+
 ### `SearchBar` was removed in favour of `Searchbar` ([8c5bc51](https://github.com/callstack/react-native-paper/commit/8c5bc5165bbbb2c6ef2c3295db731f9e491d6a5f))
 
 Udate your imports to use `Searchbar` instead of `SearchBar`.
@@ -137,5 +158,9 @@ TODO
 TODO
 
 ### The `checked` prop was removed in favor of a `status` prop in `Checkbox` and `RadioButton` ([3b09171](https://github.com/callstack/react-native-paper/commit/3b09171aff76baddcb86f0c46685a913a4b7946d))
+
+TODO
+
+### The `icon` and `avatar` props of `ListItem` and `ListAccordion` were replaced with `left` and `right` props ([27c196f](https://github.com/callstack/react-native-paper/commit/27c196fad261167608ccc66abff86b5a1db6077a))
 
 TODO
