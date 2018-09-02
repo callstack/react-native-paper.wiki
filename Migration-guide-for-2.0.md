@@ -153,6 +153,10 @@ TODO
 
 TODO
 
+### `TextInput` was redesigned with API changes ([f1cde8a](https://github.com/callstack/react-native-paper/commit/f1cde8a3fc7277a28ea9d74107075545f6fe5b8a))
+
+TODO
+
 ### Components are no longer wrapped in `Portal` by default ([1c8cf5c](https://github.com/callstack/react-native-paper/commit/1c8cf5c7328f67dde7b9dd8f9b12b3f6cf500aa8))
 
 TODO
