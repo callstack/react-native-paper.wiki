@@ -115,11 +115,20 @@ To this:
 <Button mode="outlined">Click me</Button>
 ```
 
-The `primary` prop has been removed. The text color and the background color is always primary color in `mode="text"` and `mode="outlined"` respectively. To change this behaviour, use the `color` prop to customize the color.
+The `primary` prop has been removed. The text color and the background color is always primary color in `mode="text"` and `mode="outlined"` respectively. To change this behavior, use the `color` prop to customize the color.
 
 ### Default margins from various components has been removed ([9ad9532](https://github.com/callstack/react-native-paper/commit/9ad9532051e6277588f6c782ff33da45f1434682))
 
-TODO
+Earlier, few of the components included a margin by default and you had to pass a `style` prop to override them, while most other components didn't include a margin. Now the default margin is removed for consistency.
+
+Default margin was removed from the following components:
+
+- `Button`
+- `Card`
+- `Chip`
+- `Searchbar`
+
+If you want to keep previous behavior, you can pass a `style` with `margin: 4` to these components.
 
 ### The `dark` prop was dropped in various components ([c3bf6b0](https://github.com/callstack/react-native-paper/commit/c3bf6b09aebb32ae4780920a13edf40da7c3c7ab))
 
@@ -160,20 +169,190 @@ If you're using `Toolbar`, you can replace it with `Appbar.Header` in your code.
 
 ### `Chip` was redesigned with API changes ([1d3276a](https://github.com/callstack/react-native-paper/commit/1d3276a2abc219f542677a1c8f9437b64ea5e8a9))
 
-TODO
+The `onDelete` prop of the `Chip` component was renamed to `onClose`.
+
+Change this:
+
+```js
+<Chip icon="info" onPress={this._handlePress} onDelete={this._handleDelete}>
+  Example Chip
+</Chip>
+```
+
+To this:
+
+```js
+<Chip icon="info" onPress={this._handlePress} onClose={this._handleDelete}>
+  Example Chip
+</Chip>
+```
+
+In addition, the following props were added:
+
+- `mode`
+- `avatar`
+- `selected`
+- `disabled`
 
 ### `TextInput` was redesigned with API changes ([f1cde8a](https://github.com/callstack/react-native-paper/commit/f1cde8a3fc7277a28ea9d74107075545f6fe5b8a))
 
-TODO
+The `TextInput` component now includes a `mode` prop which controls the appearance according to material design docs. By default, it's `flat`. If you want the `outline` mode, add the `mode` prop to your inputs.
 
-### Components are no longer wrapped in `Portal` by default ([1c8cf5c](https://github.com/callstack/react-native-paper/commit/1c8cf5c7328f67dde7b9dd8f9b12b3f6cf500aa8))
+Change this:
 
-TODO
+```js
+<TextInput
+  label="Email"
+  value={this.state.text}
+  onChangeText={text => this.setState({ text })}
+/>
+```
+
+To this:
+
+```js
+<TextInput
+  mode="outline"
+  label="Email"
+  value={this.state.text}
+  onChangeText={text => this.setState({ text })}
+/>
+```
+
+### Modal-like components are no longer rendered on top of everything else ([1c8cf5c](https://github.com/callstack/react-native-paper/commit/1c8cf5c7328f67dde7b9dd8f9b12b3f6cf500aa8))
+
+Some components such as `Dialog` need to be rendered on top of everything else. Previously, we had an internal component called `Portal` which took care of this. However, it doesn't play well with navigation libraries which keep old screens rendered when you navigate away.
+
+The following components used to use `Portal`:
+
+- `Dialog`
+- `FAB.Group`
+- `Modal`
+- `Snackbar`
+
+We no longer use `Portal` by default so that navigators can provide a better way of rendering content on top of the screen. We also export the `Portal` component now, so if you want to keep the previous behavior, you can wrap your component in `Portal`.
+
+Change this:
+
+```js
+<Dialog
+  visible={this.state.visible}
+  onDismiss={this._hideDialog}>
+  ...
+</Dialog>
+```
+
+To this:
+
+```js
+<Portal>
+  <Dialog
+    visible={this.state.visible}
+    onDismiss={this._hideDialog}>
+    ...
+  </Dialog>
+</Portal>
+```
 
 ### The `checked` prop was removed in favor of a `status` prop in `Checkbox` and `RadioButton` ([3b09171](https://github.com/callstack/react-native-paper/commit/3b09171aff76baddcb86f0c46685a913a4b7946d))
 
-TODO
+Instead of a `checked` prop, which is `boolean`, `Checkbox` and `RadioButton` now accept a `status` prop to be able to support additional states such as `indeterminate`.
 
-### The `icon` and `avatar` props of `ListItem` and `ListAccordion` were replaced with `left` and `right` props ([27c196f](https://github.com/callstack/react-native-paper/commit/27c196fad261167608ccc66abff86b5a1db6077a))
+Change this:
 
-TODO
+```js
+<Checkbox
+  checked={checked}
+  onPress={this._handlePress}
+/>
+```
+
+To this:
+
+```js
+<Checkbox
+  status={checked ? 'checked' : 'unchecked'}
+  onPress={this._handlePress}
+/>
+```
+
+### The `icon` and `avatar` props of `List.Item` and `List.Accordion` were replaced with `left` and `right` props ([27c196f](https://github.com/callstack/react-native-paper/commit/27c196fad261167608ccc66abff86b5a1db6077a))
+
+The `icon` and `avatar` props of `List.Item` was limited because it didn't let you render custom components such as switches. It was also confusing because the icon could render on left or right depending on whether `avatar` is specified. The `left` and `right` props make it easier to understand and provide more flexibility regarding what you can render.
+
+If your `List.Item` has only the `icon` prop, change this:
+
+```js
+<ListSection.Item icon="event" title="Some title" />
+```
+
+To this:
+
+```js
+<ListSection.Item
+  left={props => <ListSection.Icon {...props} icon="event" />}
+  title="Some title"
+/>
+```
+
+If your `List.Item` has only the `avatar` prop, change this:
+
+```js
+<ListSection.Item
+  avatar={
+    <Image
+      source={require('../assets/avatar.png')}
+      style={styles.avatar}
+    />
+  }
+  title="Some title"
+  description="Some description"
+/>
+```
+
+To this:
+
+```js
+<ListSection.Item
+  left={() =>
+    <Image
+      source={require('../assets/email-icon.png')}
+      style={styles.avatar}
+    />
+  }
+  title="Some title"
+  description="Some description"
+/>
+```
+
+If your `List.Item` has both the `icon` and `avatar` props, change this:
+
+```js
+<ListSection.Item
+  icon="event"
+  avatar={
+    <Image
+      source={require('../assets/avatar.png')}
+      style={styles.avatar}
+    />
+  }
+  title="Some title"
+  description="Some description"
+/>
+```
+
+To this:
+
+```js
+<ListSection.Item
+  left={() =>
+    <Image
+      source={require('../assets/email-icon.png')}
+      style={styles.avatar}
+    />
+  }
+  right={props => <ListSection.Icon {...props} icon="event" />}
+  title="Some title"
+  description="Some description"
+/>
+```
