@@ -121,9 +121,16 @@ The `primary` prop has been removed. The text color and the background color is 
 
 TODO
 
-### The `dark` prop was dropped in favor of `color` prop in various components ([c3bf6b0](https://github.com/callstack/react-native-paper/commit/c3bf6b09aebb32ae4780920a13edf40da7c3c7ab))
+### The `dark` prop was dropped in various components ([c3bf6b0](https://github.com/callstack/react-native-paper/commit/c3bf6b09aebb32ae4780920a13edf40da7c3c7ab))
 
-TODO
+In some components, the `dark` prop used to control whether the icon will be light or dark. Now you need to use the `color` prop instead which is more flexible. By default, the color is determined automatically depending on how dark the background color is.
+
+The prop was removed in the following components:
+
+- `FAB`
+- `ToolbarAction` (now `Appbar.Action`)
+- `ToolbarBackAction` (now `Appbar.BackAction`)
+- `ToolbarContent` (now `Appbar.Content`)
 
 ### The `color` prop was removed from `DrawerItem` ([734cd98](https://github.com/callstack/react-native-paper/commit/734cd9892a8e65512dc296cf78219677be940502))
 
@@ -131,7 +138,7 @@ Instead of the `color` prop, you can now customize theme's `primary` and `text` 
 
 ### The duration statics in `Snackbar` were changed ([bc5d967](https://github.com/callstack/react-native-paper/commit/bc5d967772dff02e40d5414692cf389bf9624cd9))
 
-`Snackbar.DURATION_SHORT` (2500ms), `Snackbar.DURATION_LONG` (3500ms) and `Snackbar.DURATION_INDEFINITE` were removed in favor of `Snackbar.DURATION_SHORT` (4000ms), `Snackbar.DURATION_MEDIUM` (7000ms) and `Snackbar.DURATION_LONG` (10000ms). Either migrate to the new values in your code or pass milliseconds directly to keep old behaviour
+`Snackbar.DURATION_SHORT` (2500ms), `Snackbar.DURATION_LONG` (3500ms) and `Snackbar.DURATION_INDEFINITE` were removed in favor of `Snackbar.DURATION_SHORT` (4000ms), `Snackbar.DURATION_MEDIUM` (7000ms) and `Snackbar.DURATION_LONG` (10000ms). Either migrate to the new values in your code or pass milliseconds directly to keep the old behavior.
 
 Change this:
 
@@ -147,7 +154,9 @@ To this:
 
 ### `Toolbar` was split into `Appbar` and `Appbar.Header` ([d9a3d77](https://github.com/callstack/react-native-paper/commit/d9a3d77d3407b3ec399116b8523d416a8c79d5bc))
 
-TODO
+The difference between `Appbar` and `Appbar.Header` is that `Appbar.Header` applies extra space at the top to compensate for translucent statusbar, while `Appbar` doesn't apply any tweaks.
+
+If you're using `Toolbar`, you can replace it with `Appbar.Header` in your code.
 
 ### `Chip` was redesigned with API changes ([1d3276a](https://github.com/callstack/react-native-paper/commit/1d3276a2abc219f542677a1c8f9437b64ea5e8a9))
 
