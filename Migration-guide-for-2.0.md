@@ -1,3 +1,11 @@
+In React Native Paper 2.0, we redesigned various components to match the updated material design guidelines. We also worked on making existing components more flexible. Some of these changes needed changes in the API because the previous API was too limiting. We have tried to cover the changes in this guide so you can update your code to the new version.
+
+Since there are a lot of changes, we are also working on a [codemod](https://github.com/callstack/react-native-paper-codemod) so these changes can be automated with minimal manual work.
+
+The previous version will still receive bug fixes, so you don't have to upgrade right away. But it won't receive any new features.
+
+So here are the list of breaking changes:
+
 ### Various components were renamed and/or grouped under a namespace
 
 - `Toolbar` → `Appbar.Header`
@@ -21,7 +29,7 @@
 
 ### `SearchBar` was removed in favour of `Searchbar` ([8c5bc51](https://github.com/callstack/react-native-paper/commit/8c5bc5165bbbb2c6ef2c3295db731f9e491d6a5f))
 
-Udate your imports to use `Searchbar` instead of `SearchBar`.
+Update your imports to use `Searchbar` instead of `SearchBar`.
 
 Change this:
 
@@ -85,7 +93,7 @@ import { Surface } from 'react-native-paper';
 
 ### `Button` was redesigned with API changes ([37091c7](https://github.com/callstack/react-native-paper/commit/37091c7616ffa738b700d443f777b50bb9721be4))
 
-The `raised` prop has been removed in favour of a `mode` prop.
+The `raised` prop has been removed in favor of a `mode` prop.
 
 If you have `raised={true}` and `primary={true}`, update it to `mode="contained"`.
 
@@ -356,3 +364,37 @@ To this:
   description="Some description"
 />
 ```
+
+## The `*tintColor` props were renamed to just `color` in `BottomNavigation` ([2d7f50c](https://github.com/callstack/react-native-paper/commit/2d7f50ce08732f4d44887421347fe05efc53989e))
+
+The `renderIcon` and `renderLabel` props now receive a `color` property in the arguments instead of `tintColor` for consistency with other components
+
+The `activeTintColor` and `inactiveTintColor` props were renamed to `activeColor` and `inactiveColor` respectively.
+
+Change this:
+
+```js
+<BottomNavigation
+  navigationState={this.state}
+  onIndexChange={this._handleIndexChange}
+  renderScene={this._renderScene}
+  activeTintColor="#FBF7DB"
+  inactiveTintColor="#853D4B"
+/>
+```
+
+To this:
+
+```js
+<BottomNavigation
+  navigationState={this.state}
+  onIndexChange={this._handleIndexChange}
+  renderScene={this._renderScene}
+  activeColor="#FBF7DB"
+  inactiveColor="#853D4B"
+/>
+```
+
+---
+
+If this guide is missing something or you spot an error, please [open an issue in the repo](https://github.com/callstack/react-native-paper/issues/new).
