@@ -365,35 +365,9 @@ To this:
 />
 ```
 
-## The `*tintColor` props were renamed to just `color` in `BottomNavigation` ([2d7f50c](https://github.com/callstack/react-native-paper/commit/2d7f50ce08732f4d44887421347fe05efc53989e))
+## The `tintColor` props were renamed to just `color` in `BottomNavigation` ([2d7f50c](https://github.com/callstack/react-native-paper/commit/2d7f50ce08732f4d44887421347fe05efc53989e))
 
 The `renderIcon` and `renderLabel` props now receive a `color` property in the arguments instead of `tintColor` for consistency with other components
-
-The `activeTintColor` and `inactiveTintColor` props were renamed to `activeColor` and `inactiveColor` respectively.
-
-Change this:
-
-```js
-<BottomNavigation
-  navigationState={this.state}
-  onIndexChange={this._handleIndexChange}
-  renderScene={this._renderScene}
-  activeTintColor="#FBF7DB"
-  inactiveTintColor="#853D4B"
-/>
-```
-
-To this:
-
-```js
-<BottomNavigation
-  navigationState={this.state}
-  onIndexChange={this._handleIndexChange}
-  renderScene={this._renderScene}
-  activeColor="#FBF7DB"
-  inactiveColor="#853D4B"
-/>
-```
 
 ---
 
