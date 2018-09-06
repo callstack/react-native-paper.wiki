@@ -9,7 +9,7 @@ So here are the list of breaking changes:
 ### Various components were renamed and/or grouped under a namespace
 
 - `Toolbar` → `Appbar.Header`
-- `Toolbar.Action` → `Toolbar.Action`
+- `Toolbar.Action` → `Appbar.Action`
 - `ToolbarBackAction` → `Appbar.BackAction`
 - `ToolbarContent` → `Appbar.Content`
 - `CardActions` → `Card.Actions`
