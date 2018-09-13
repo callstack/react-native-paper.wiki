@@ -1,6 +1,6 @@
 ## Core meeting notes
 
-`react-native-paper` is sponsored by [Callstack.io](https://callstack.io/). Our team makes sure to support and improve this library for both internal projects and for the awesome community. We discuss in our [OSS Slack](callstackoss.slack.com) and have core meetings from time to time, we are going to share notes here.
+`react-native-paper` is sponsored by [Callstack.io](https://callstack.io/). Our team makes sure to support and improve this library for both internal projects and for the awesome community. We discuss in our [Discord](https://discord.gg/zwR2Cdh) and have core meetings from time to time, we are going to share notes here.
 
 ## Recent Notes
 
