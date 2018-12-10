@@ -20,7 +20,4 @@
 
 * ToggleButton!
 * feat: ability to change button text case #674
-
-## Issues to take care
-* 
  
