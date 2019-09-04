@@ -25,6 +25,14 @@ import AwesomeIcon from 'react-native-vector-icons/FontAwesome';
         // ...
       </PaperProvider>
 ``` 
+### Other minior changes
+
+* export `useTheme` hook
+* new dark theme colors
+
+## New Components
+
+### `ToggleButton.Row`
 
 ## Component level changes
 
@@ -32,23 +40,51 @@ import AwesomeIcon from 'react-native-vector-icons/FontAwesome';
 Bug Fixes
 * add animation scale from `theme` to animations in Menu.
 * disable menu interaction while hiding
+* reduce menu open delay
 Features
 * add `contentStyle` prop
+
 ### `Typography`
 Bug Fixes
 * add letter-spacing that follows guidelines
+
 ### `AvatarText`
 Features
 * add `labelStyle` prop
+
 ### `HelperText`
 Features
 * add `testID`prop
+
 ### `TextInput`
 Bug Fixes
 * adjustsFontSizeToFit does not exist on TextInput
+* fix dissapearing placeholder on web
 Features
 * 
-Surface
+
+### `Surface`
 Bug Fixes
 * consistent elevation bahaviour across platforms
+
+### `IconButton`
+Bug Fixes
+* Scaling button by 1.5
+
+### `List.Item`
+Bug Fixes
+* properly render `description` prop
+
+### `Modal`
+Bug Fixes
+* wrap modal children in `SafeAreaView`
+
+### `Banner`
+Features
+* add `contentStyle` prop
+
+### `Chip`
+Features
+* `onLongPress` handler
+
 ### Other
