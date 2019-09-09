@@ -52,6 +52,18 @@ Bug Fixes
 Features
 * add `labelStyle` prop
 
+### `AppHeader`
+Bug Fixes
+* add elevation to wrapper style on Android
+
+### `Button`
+Features
+* add labelStyle prop
+
+### `FAB`
+Bug Fixes
+* always display activity indicator if loading property is set to true
+
 ### `HelperText`
 Features
 * add `testID`prop
@@ -60,8 +72,9 @@ Features
 Bug Fixes
 * adjustsFontSizeToFit does not exist on TextInput
 * fix dissapearing placeholder on web
+* fix typescript error when setting ref
 Features
-* 
+* fontWeight prop
 
 ### `Surface`
 Bug Fixes
@@ -72,19 +85,37 @@ Bug Fixes
 * Scaling button by 1.5
 
 ### `List.Item`
+Features
+* add (title|description)numberOfLines prop
 Bug Fixes
 * properly render `description` prop
+
+### `List.Accordion`
+Features
+* (title|description)numberOfLines prop
 
 ### `Modal`
 Bug Fixes
 * wrap modal children in `SafeAreaView`
+Features
+* contentContainerStyle prop
 
 ### `Banner`
 Features
 * add `contentStyle` prop
 
 ### `Chip`
+Bug Fixes
+* update `close` icon to `material community icons` 
 Features
 * `onLongPress` handler
+
+### `ProgressBar`
+Bug Fixes
+* only start/stop progressBar animation if visible prop changes
+
+### `Searchbar`
+Features
+* inputStyle prop
 
 ### Other
