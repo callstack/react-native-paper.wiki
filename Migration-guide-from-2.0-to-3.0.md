@@ -49,8 +49,12 @@ import AwesomeIcon from 'react-native-vector-icons/FontAwesome';
 * add `labelStyle` prop
 
 ### `Banner`
+** BREAKING CHANGE**
+* change prop `image` to `icon`
+
 **Features:**
 * add `contentStyle` prop
+
 
 ### `BottomNavigation`
 **Bug Fixes:**
@@ -60,6 +64,7 @@ import AwesomeIcon from 'react-native-vector-icons/FontAwesome';
 **Bug Fixes:**
 * use own `ActivityIndicator`
 * do not apply elevation on outlined button
+
 **Features:**
 * add labelStyle prop
 
@@ -75,6 +80,7 @@ import AwesomeIcon from 'react-native-vector-icons/FontAwesome';
 **Bug Fixes:**
 * update `close` icon to `material community icons` 
 * types correction
+
 **Features:**
 * `onLongPress` handler
 * `textStyle` prop
@@ -90,7 +96,8 @@ import AwesomeIcon from 'react-native-vector-icons/FontAwesome';
 ### `FAB`
 **Bug Fixes:**
 * always display activity indicator if loading property is set to true
-Features
+
+**Features:**
 * support loading indicator for FAB
 
 ### `FAB.Group`
@@ -115,6 +122,7 @@ Features
 **Bug Fixes:**
 * properly render `description` prop
 * icon spacing
+
 **Features:**
 * add (title|description)numberOfLines prop
 * add `titleStyle` and `descriptionStyle` props
@@ -127,6 +135,7 @@ Features
 * dismiss menu on window layout change
 * properly handle back button press in menu
 * fix the alignment issue
+
 **Features:**
 * add `contentStyle` prop
 * make the menu keyboard-accessible on web
@@ -135,6 +144,7 @@ Features
 **Bug Fixes:**
 * wrap modal children in `SafeAreaView`
 * disable interaction when fading out modal
+
 **Features:**
 * contentContainerStyle prop
 
@@ -163,6 +173,7 @@ Features
 * pass flattened styles to adjustPadding
 * use theme font in TextInputFlat
 * fix `editable` and `disable` props behavior
+
 **Features:**
 * fontWeight prop
 * add ability to change `fontSize` and `height`
