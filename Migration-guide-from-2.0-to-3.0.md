@@ -42,12 +42,19 @@ Bug Fixes
 * disable menu interaction while hiding
 * reduce menu open delay
 * dismiss menu on window layout change
+* properly handle back button press in menu
+* fix the alignment issue
 Features
 * add `contentStyle` prop
+* make the menu keyboard-accessible on web
 
 ### `Typography`
 Bug Fixes
 * add letter-spacing that follows guidelines
+
+### `BottomNavigation`
+Bug Fixes
+* use `active` instead of `text` for ripple color 
 
 ### `AvatarText`
 Features
@@ -64,10 +71,21 @@ Bug Fixes
 ### `Button`
 Features
 * add labelStyle prop
+Bug Fixes
+* use own `ActivityIndicator`
+* do not apply elevation on outlined button
 
 ### `FAB`
+Features
+* support loading indicator for FAB
 Bug Fixes
 * always display activity indicator if loading property is set to true
+
+### `FAB.Group`
+Bug Fixes
+* remove StatusBar from FAB Group
+* icon type in `actions`
+
 
 ### `HelperText`
 Features
@@ -76,10 +94,16 @@ Features
 ### `TextInput`
 Bug Fixes
 * adjustsFontSizeToFit does not exist on TextInput
-* fix dissapearing placeholder on web
-* fix typescript error when setting ref
+* dissapearing placeholder on web
+* typescript error when setting ref
+* pass flattened styles to adjustPadding
+* use theme font in TextInputFlat
+* fix `editable` and `disable` props behaviour
 Features
 * fontWeight prop
+* add ability to change `fontSize` and `height`
+* add `padding` prop
+* allow to make inputs uncontrolled with defaultValue
 
 ### `Surface`
 Bug Fixes
@@ -89,15 +113,23 @@ Bug Fixes
 Bug Fixes
 * Scaling button by 1.5
 
+### `CrossFadeIcon`
+Features
+* aad scale property to control cross fade icon animation time
+
 ### `List.Item`
 Features
 * add (title|description)numberOfLines prop
+* add `titleStyle` and `descriptionStyle` props
 Bug Fixes
 * properly render `description` prop
+* icon spacing
+
 
 ### `List.Accordion`
 Features
 * (title|description)numberOfLines prop
+* add titleStyle and descriptionStyle props
 
 ### `Modal`
 Bug Fixes
@@ -116,6 +148,7 @@ Bug Fixes
 * types correction
 Features
 * `onLongPress` handler
+* `textStyle` prop
 
 ### `ProgressBar`
 Bug Fixes
@@ -124,9 +157,22 @@ Bug Fixes
 ### `Searchbar`
 Features
 * inputStyle prop
+* custom icon for clear button
 
 ### `Card`
 Bug Fixes
 * fix Card flow type
+
+### `Card.Title`
+Features
+* `leftStyle` and `rightStyle`
+
+### `RadioGroup`
+Bug Fixes
+* fix animation
+
+### `DrawerSection`
+Bug Fixes
+* fix bug with applying backgroundColor 
 
 ### Other
