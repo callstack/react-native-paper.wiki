@@ -25,7 +25,7 @@ import AwesomeIcon from 'react-native-vector-icons/FontAwesome';
         // ...
       </PaperProvider>
 ``` 
-### Other minior changes
+### Other minor changes
 
 * export `useTheme` hook
 * new dark theme colors
@@ -37,143 +37,141 @@ import AwesomeIcon from 'react-native-vector-icons/FontAwesome';
 ## Component level changes
 
 ### `Menu`
-**Bug Fixes**
+**Bug Fixes:**
 * add animation scale from `theme` to animations in Menu.
 * disable menu interaction while hiding
 * reduce menu open delay
 * dismiss menu on window layout change
 * properly handle back button press in menu
 * fix the alignment issue
-**Features**
+**Features:**
 * add `contentStyle` prop
 * make the menu keyboard-accessible on web
 
 ### `Typography`
-**Bug Fixes**
+**Bug Fixes:**
 * add letter-spacing that follows guidelines
 
 ### `BottomNavigation`
-**Bug Fixes**
+**Bug Fixes:**
 * use `active` instead of `text` for ripple color 
 
 ### `AvatarText`
-**Features**
+**Features:**
 * add `labelStyle` prop
 
 ### `AppHeader`
-**Bug Fixes**
+**Bug Fixes:**
 * add elevation to wrapper style on Android
 
 ### `Appbar`
-**Bug Fixes**
+**Bug Fixes:**
 * do not pass any additional props to custom children components
 
 ### `Button`
-**Bug Fixes**
+**Bug Fixes:**
 * use own `ActivityIndicator`
 * do not apply elevation on outlined button
-**Features**
+**Features:**
 * add labelStyle prop
 
 ### `FAB`
-**Bug Fixes**
+**Bug Fixes:**
 * always display activity indicator if loading property is set to true
 Features
 * support loading indicator for FAB
 
 
 ### `FAB.Group`
-**Bug Fixes**
+**Bug Fixes:**
 * remove StatusBar from FAB Group
 * icon type in `actions`
 
 
 ### `HelperText`
-**Features**
+**Features:**
 * add `testID`prop
 
 ### `TextInput`
-**Bug Fixes**
+**Bug Fixes:**
 * adjustsFontSizeToFit does not exist on TextInput
-* dissapearing placeholder on web
+* disappearing placeholder on web
 * typescript error when setting ref
 * pass flattened styles to adjustPadding
 * use theme font in TextInputFlat
-* fix `editable` and `disable` props behaviour
-**Features**
+* fix `editable` and `disable` props behavior
+**Features:**
 * fontWeight prop
 * add ability to change `fontSize` and `height`
 * add `padding` prop
 * allow to make inputs uncontrolled with defaultValue
 
 ### `Surface`
-**Bug Fixes**
+**Bug Fixes:**
 * consistent elevation behavior across platforms
 
 ### `IconButton`
-**Bug Fixes**
+**Bug Fixes:**
 * Scaling button by 1.5
 
 ### `CrossFadeIcon`
-**Features**
+**Features:**
 * aad scale property to control cross fade icon animation time
 
 
 ### `List.Item`
-**Bug Fixes**
+**Bug Fixes:**
 * properly render `description` prop
 * icon spacing
-**Features**
+**Features:**
 * add (title|description)numberOfLines prop
 * add `titleStyle` and `descriptionStyle` props
 
 ### `List.Accordion`
-**Features**
+**Features:**
 * (title|description)numberOfLines prop
 * add titleStyle and descriptionStyle props
 
 ### `Modal`
-**Bug Fixes**
+**Bug Fixes:**
 * wrap modal children in `SafeAreaView`
 * disable interaction when fading out modal
-**Features**
+**Features:**
 * contentContainerStyle prop
 
 ### `Banner`
-**Features**
+**Features:**
 * add `contentStyle` prop
 
 ### `Chip`
-**Bug Fixes**
+**Bug Fixes:**
 * update `close` icon to `material community icons` 
 * types correction
-**Features**
+**Features:**
 * `onLongPress` handler
 * `textStyle` prop
 
 ### `ProgressBar`
-**Bug Fixes**
+**Bug Fixes:**
 * only start/stop progressBar animation if visible prop changes
 
 ### `Searchbar`
-**Features**
+**Features:**
 * inputStyle prop
 * custom icon for clear button
 
 ### `Card`
-**Bug Fixes**
+**Bug Fixes:**
 * fix Card flow type
 
 ### `Card.Title`
-**Features**
+**Features:**
 * `leftStyle` and `rightStyle`
 
 ### `RadioGroup`
-**Bug Fixes**
+**Bug Fixes:**
 * fix animation
 
 ### `DrawerSection`
-**Bug Fixes**
-* fix bug with applying backgroundColor 
-
-### Other
+**Bug Fixes:**
+* fix bug with applying backgroundColor
