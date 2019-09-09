@@ -41,6 +41,7 @@ Bug Fixes
 * add animation scale from `theme` to animations in Menu.
 * disable menu interaction while hiding
 * reduce menu open delay
+* dismiss menu on window layout change
 Features
 * add `contentStyle` prop
 
@@ -55,6 +56,10 @@ Features
 ### `AppHeader`
 Bug Fixes
 * add elevation to wrapper style on Android
+
+### `Appbar`
+Bug Fixes
+* do not pass any additional props to custom children components
 
 ### `Button`
 Features
@@ -97,6 +102,7 @@ Features
 ### `Modal`
 Bug Fixes
 * wrap modal children in `SafeAreaView`
+* disable interaction when fading out modal
 Features
 * contentContainerStyle prop
 
@@ -107,6 +113,7 @@ Features
 ### `Chip`
 Bug Fixes
 * update `close` icon to `material community icons` 
+* types correction
 Features
 * `onLongPress` handler
 
@@ -117,5 +124,9 @@ Bug Fixes
 ### `Searchbar`
 Features
 * inputStyle prop
+
+### `Card`
+Bug Fixes
+* fix Card flow type
 
 ### Other
