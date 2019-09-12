@@ -5,6 +5,7 @@
 ## Recent Notes
 
 ### 2019 - react-native-paper as a product
+* [September 12](https://github.com/callstack/react-native-paper/wiki/September-12,-2019)
 * [August 22](https://github.com/callstack/react-native-paper/wiki/August-22,-2019)
 * [May 30](https://github.com/callstack/react-native-paper/wiki/May-30,-2019)
 * [May 23](https://github.com/callstack/react-native-paper/wiki/May-23,-2019)
