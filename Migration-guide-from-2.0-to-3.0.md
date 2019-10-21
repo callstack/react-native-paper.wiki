@@ -1,6 +1,6 @@
 <h1 align="center">**WIP**</h1> 
 
-# Changes introduced in `react-native-paper` in `3.0` version
+# Changes introduced in `react-native-paper 3.0` version
 
 ## Library level changes
 
