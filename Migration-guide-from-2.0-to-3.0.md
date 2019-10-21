@@ -1,5 +1,3 @@
-<h1 align="center">**WIP**</h1> 
-
 # Changes introduced in `react-native-paper 3.0` version
 
 ## Library level changes
@@ -7,8 +5,8 @@
 ### The library was migrated from `Flow` to `TypeScript`
 From a user perspective, not much has changed. In general, typings are improved, they are more strict.
 ### Migration from `MaterialIcons` to `MaterialCommunityIcons`
-Due to that change, there are a lot more icons to use, but the names of the icons can be different between packages.
-I.e `more-vert` icon will be `dots-vertical`
+Due to that change, there are much more icons to use, but the names of the icons can be different between packages.
+I.e `more-vert` from `MaterialIcons` is `dots-vertical` from `MaterialCommunityIcons`
 ### Possibility to use custom `Icon` component
 The library is using `MaterialCommunityIcons` by default, but it is possible to specify a custom `Icon` component.
 To use custom icon component setup properly the `PaperProvider`
@@ -28,7 +26,7 @@ import AwesomeIcon from 'react-native-vector-icons/FontAwesome';
 ### Other minor changes
 
 * export `useTheme` hook
-* new dark theme colors
+* new dark theme colors, compliant with Material Design Guidelines
 
 ## New Components
 
@@ -62,7 +60,7 @@ import AwesomeIcon from 'react-native-vector-icons/FontAwesome';
 
 ### `Button`
 **Bug Fixes:**
-* use own `ActivityIndicator`
+* use own `ActivityIndicator` instead the one from React-Native
 * do not apply elevation on outlined button
 
 **Features:**
@@ -87,11 +85,11 @@ import AwesomeIcon from 'react-native-vector-icons/FontAwesome';
 
 ### `CrossFadeIcon`
 **Features:**
-* aad scale property to control cross fade icon animation time
+* add scale property to control cross fade icon animation time
 
 ### `DrawerSection`
 **Bug Fixes:**
-* fix bug with applying backgroundColor
+* fix bug with applying background color
 
 ### `FAB`
 **Bug Fixes:**
@@ -107,11 +105,11 @@ import AwesomeIcon from 'react-native-vector-icons/FontAwesome';
 
 ### `HelperText`
 **Features:**
-* add `testID`prop
+* add `testID` prop
 
 ### `IconButton`
 **Bug Fixes:**
-* Scaling button by 1.5
+* fix button scaling
 
 ### `List.Accordion`
 **Features:**
@@ -129,7 +127,7 @@ import AwesomeIcon from 'react-native-vector-icons/FontAwesome';
 
 ### `Menu`
 **Bug Fixes:**
-* add animation scale from `theme` to animations in Menu.
+* apply animation scale from `theme` to animations in Menu.
 * disable menu interaction while hiding
 * reduce menu open delay
 * dismiss menu on window layout change
@@ -148,10 +146,6 @@ import AwesomeIcon from 'react-native-vector-icons/FontAwesome';
 **Features:**
 * contentContainerStyle prop
 
-### `ProgressBar`
-**Bug Fixes:**
-* only start/stop progressBar animation if visible prop changes
-
 ### `RadioGroup`
 **Bug Fixes:**
 * fix animation
@@ -167,17 +161,15 @@ import AwesomeIcon from 'react-native-vector-icons/FontAwesome';
 
 ### `TextInput`
 **Bug Fixes:**
-* adjustsFontSizeToFit does not exist on TextInput
-* disappearing placeholder on web
-* typescript error when setting ref
+* fix adjustsFontSizeToFit does not exist on TextInput error
+* fix disappearing placeholder on web
+* fix typescript error when setting ref
 * pass flattened styles to adjustPadding
 * use theme font in TextInputFlat
 * fix `editable` and `disable` props behavior
 
 **Features:**
-* fontWeight prop
-* add ability to change `fontSize` and `height`
-* add `padding` prop
+* add ability to change `fontSize`, `height` and `fontWeight`
 * allow to make inputs uncontrolled with defaultValue
 
 ### `Typography`
