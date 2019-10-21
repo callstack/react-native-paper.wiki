@@ -5,7 +5,7 @@
 ## Library level changes
 
 ### The library was migrated from `Flow` to `TypeScript`
-From a user perspective, not much has changed. In general, typings are improved, they are more specific.
+From a user perspective, not much has changed. In general, typings are improved, they are more strict.
 ### Migration from `MaterialIcons` to `MaterialCommunityIcons`
 Due to that change, there are a lot more icons to use, but the names of the icons can be different between packages.
 I.e `more-vert` icon will be `dots-vertical`
