@@ -8,7 +8,7 @@ From a user perspective, not much has changed. In general, typings are improved,
 Due to that change, there are much more icons to use, but the names of the icons can be different between packages.
 I.e `more-vert` from `MaterialIcons` is `dots-vertical` from `MaterialCommunityIcons`
 ### Possibility to use custom `Icon` component
-The library is using `MaterialCommunityIcons` by default, but it is possible to specify a custom `Icon` component.
+The library uses `MaterialCommunityIcons` by default, but it is possible to specify a custom `Icon` component.
 To use custom icon component setup properly the `PaperProvider`
 
 ```js
