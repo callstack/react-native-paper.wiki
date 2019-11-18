@@ -33,23 +33,23 @@ In v3.x `fonts` object should have following structure:
 ```js
     regular: {
       fontFamily: 'System',
-      fontWeight: '400' as '400',
+      fontWeight: '400',
     },
     medium: {
       fontFamily: 'System',
-      fontWeight: '500' as '500',
+      fontWeight: '500',
     },
     light: {
       fontFamily: 'System',
-      fontWeight: '300' as '300',
+      fontWeight: '300',
     },
     thin: {
       fontFamily: 'System',
-      fontWeight: '100' as '100',
+      fontWeight: '100',
     },
 ```
 
-wWen you pass a `font` from `theme` to your custom component make sure to spread it, since `font` is an `object` in v3.x
+When you pass a `font` from `theme` to your custom component make sure to spread it, since `font` is an `object` in v3.x
 
 ```js
 style={{
