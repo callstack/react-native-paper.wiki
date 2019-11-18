@@ -23,6 +23,19 @@ import AwesomeIcon from 'react-native-vector-icons/FontAwesome';
         // ...
       </PaperProvider>
 ``` 
+### Changes to the structure of the fonts object in theme
+
+In version 2.x each property e.g. `regular` or `medium` in `fonts` object was a string and contained information about font family and weight.
+In version 3.x each property in `fonts` object is a an object containing `fontFamily` and `fontWeight` properties. Thanks to those changes, we can support more granular font definitions in theme.
+
+A gotcha - when you pass a `font` from `theme` to your custom component make sure to spread it, since `font` is an `object` in v3.x
+
+```
+style={{
+  ...theme.fonts.regular
+}}
+```
+
 ### Other minor changes
 
 * export `useTheme` hook
