@@ -23,6 +23,7 @@ What we want to include in future releases of Paper
   * close inactive PRs and add stale bot https://github.com/react-navigation/react-navigation/blob/master/.github/workflows/stale.yml
   * changelog improvements - generate changelog based on the component name from commit message scope
      * fix(Menu): adjust the position of menu
-     * validate PR names to follow semantic commit pattern with scope
+     * validate PR names to follow semantic commit pattern with scope 
+     * https://github.com/zeke/semantic-pull-requests
   * Github action for closing stale issues 
 
