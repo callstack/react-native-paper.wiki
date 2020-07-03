@@ -15,11 +15,14 @@ This version comes with support for `TextInput` adornments - `Affix` and `Icon`.
 ```js
 import { TextInput } from "react-native-paper";
 // ...
+
 <TextInput
   // ...
   left={<TextInput.Icon name="heart" color={"#ff0000"} onPress={() => {}} />}
   right={<TextInput.Affix text="/100" />}
 />;
+
+// ...
 ```
 
 ## Extending the theme with TypeScript
