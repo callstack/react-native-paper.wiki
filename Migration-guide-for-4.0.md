@@ -2,9 +2,7 @@
 
 # Library level changes
 
-The library takes advantage of the React Native 62 improvements, automatically detecting dark/light theme preference, as well as `reduce motion` accessibility settings and adjusts components appearance accordingly. We also extend theme customization ability, allowing you to add your own custom properties to it. 
-
-Version `4.0` comes also with `InputAdornments` for `TextInput`.
+The library takes advantage of the React Native 62 improvements, automatically detecting dark/light theme preference, as well as `reduce motion` accessibility settings and adjusting components appearance accordingly. We also extend theme customization ability to work with TypeScript.
 
 All of our Examples have been migrated to React Hooks, as we wanted to reflect the way React Native is currently used.
 
@@ -12,62 +10,26 @@ There's also a ton of improvements in types, accessibility and a lot of bug fixe
 
 ## TextInput adornments
 
-This version comes with support for `TextInput` adornments - `Affix` and `Icon`. Both adornment variants can be placed in two available slots: `right` and `left`, which come as properties for `TextInput`.
+This version comes with support for `TextInput` adornments - `Affix` and `Icon`. Both adornment variants can be placed in two available slots: `right` and `left`, which are accepted as properties for `TextInput`.
 
 ```js
-import { TextInput } from 'react-native-paper';
+import { TextInput } from "react-native-paper";
 // ...
-        <TextInput
-      // ...
-          left={
-            <TextInput.Icon
-              name="heart"
-              color={'#ff0000'}
-              onPress={() => {}}
-            />
-          }
-          right={<TextInput.Affix text="/100" />}
-        />
-
-
+<TextInput
+  // ...
+  left={<TextInput.Icon name="heart" color={"#ff0000"} onPress={() => {}} />}
+  right={<TextInput.Affix text="/100" />}
+/>;
 ```
 
-## Extending the theme
+## Extending the theme with TypeScript
 
-Keeping your own properties in the the theme is now fully supported by our library:
-
-```tsx
-import * as React from 'react';
-import { DefaultTheme, Provider as PaperProvider } from 'react-native-paper';
-import App from './src/App';
-
-const theme = {
-  ...DefaultTheme,
-  // Specify custom property
-  myOwnProperty: true,
-  // Specify custom property in nested object
-  colors: {
-    myOwnColor: '#BADA55',
-  }
-};
-
-export default function Main() {
-  return (
-    <PaperProvider theme={theme}>
-      <App />
-    </PaperProvider>
-  );
-}
-```
-
-### Typescript
-
-By default it won't work well with typescript, but we can take advantage of `global augmentations` and specify the new properties that we added to the theme:
+Up until now, theme extending didn't work with TypeScript. With the new feature, we can use `global augmentations` to specify the new custom properties that we want to be added to the theme:
 
 ```tsx
-import * as React from 'react';
-import { DefaultTheme, Provider as PaperProvider } from 'react-native-paper';
-import App from './src/App';
+import * as React from "react";
+import { DefaultTheme, Provider as PaperProvider } from "react-native-paper";
+import App from "./src/App";
 
 declare global {
   namespace ReactNativePaper {
@@ -85,10 +47,10 @@ const theme = {
   ...DefaultTheme,
   // Specify custom property
   myOwnProperty: true,
-    // Specify custom property in nested object
+  // Specify custom property in nested object
   colors: {
-    myOwnColor: '#BADA55',
-  }
+    myOwnColor: "#BADA55",
+  },
 };
 
 export default function Main() {
@@ -102,8 +64,6 @@ export default function Main() {
 
 As you can see, custom properties e.q. `myOwnColor` defined in nested object e.g. `colors` needs to be declared in its own interface. You'll find more information in our [example app](https://github.com/callstack/react-native-paper/blob/master/example/src/index.tsx) where we have it implemented.
 
-
-
 ## New Components
 
 - `TextInput.Affix`
@@ -116,7 +76,7 @@ As you can see, custom properties e.q. `myOwnColor` defined in nested object e.g
 Bug fixes:
 
 - add wrapperStyle to Snackbar ([#1865](https://github.com/callstack/react-native-paper/issues/1865)) ([3a00234](https://github.com/callstack/react-native-paper/commit/3a00234))
-  
+
 Features:
 
 - create Checkbox.Item component ([2900b04](https://github.com/callstack/react-native-paper/commit/2900b04))
@@ -181,7 +141,7 @@ Bug fixes:
 
 Bug fixes:
 
-- fix CrossFadeIcon animation when icon passed as a function  ([#1896](https://github.com/callstack/react-native-paper/issues/1896)) ([710d364](https://github.com/callstack/react-native-paper/commit/710d364))
+- fix CrossFadeIcon animation when icon passed as a function ([#1896](https://github.com/callstack/react-native-paper/issues/1896)) ([710d364](https://github.com/callstack/react-native-paper/commit/710d364))
 
 ### `Menu`
 
