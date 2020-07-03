@@ -1,39 +1,41 @@
-## Changes introduced in react-native-paper 4.0 version
+# Changes introduced in `react-native-paper 4.0` version
 
-Library level changes
+## Library level changes
 
-- All of the examples were migrated to React Hooks, as well as some of the components.
+The library takes advantage of the React Native 62 improvements, automatically detecting dark/light theme preference, as well as `reduce motion` accessibility settings and adjusting components appearance accordingly. We also extend theme customization ability, allowing you to add your own custom properties to it.
 
-- Ref typings were added to all components where they were missing
+All of our Examples have been migrated to React Hooks, as we wanted to reflect the way React Native is currently used.
 
-- `useNativeDriver` prop is explicitly passed to all animations
+There's also a ton of improvements in types, accessibility and a lot of bug fixes.
 
 
 ## New Components
 
-`TextInput.Affix`
-`TextInput.Icon`
+- `TextInput.Affix`
+- `TextInput.Icon`
 
 ## Component level changes
 
-- `Snackbar`
-fixes:
-
+### `Snackbar`
+Bug fixes:
 - add wrapperStyle override to Snackbar
 
-- `Checkbox`
-  fix:
+### `Checkbox`
+Bug fixes:
 - always display checkbox icon in LTR direction (#1864) (ac3d8ac)
 
-- `CardTitle`
-  fix:
+### `CardTitle`
+Bug fixes:
 - card title with 1 line only (#1809) (a0b1a3e)
 
-- `MenuItem`
+### `MenuItem`
+Bug fixes:
 - fix menu item height (#1847) (cc14479)
 
-* `Button`
-* fix warning thrown on button animation (#1769) (4b400d6)
+### `Button`
+Bug fixes:
+- fix warning thrown on button animation (#1769) (4b400d6)
 
-* `FABGroup`
-* prevent FABGroup click when its hidden (#1845) (8f2a98f)
+### `FABGroup`
+Bug fixes:
+- prevent FABGroup click when its hidden (#1845) (8f2a98f)
